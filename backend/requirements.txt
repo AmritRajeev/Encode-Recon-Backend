@@ -1,0 +1,6 @@
+flask>=3.0
+numpy>=1.24
+pandas>=2.0
+yfinance>=0.2
+dwave-samplers>=1.2
+dimod>=0.12
